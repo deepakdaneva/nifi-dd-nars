@@ -6,7 +6,7 @@ updates:
     target-branch: development
     schedule:
       interval: weekly
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
     commit-message:
       prefix: build
       include: scope
@@ -29,6 +29,7 @@ updates:
         update-types: [minor, patch]
 
   - package-ecosystem: github-actions
+    open-pull-requests-limit: 0
     directory: /
     target-branch: development
     schedule:
